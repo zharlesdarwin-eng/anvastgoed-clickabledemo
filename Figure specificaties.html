@@ -1,0 +1,96 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <style>
+      
+    </style>
+</head>
+<body>
+    <!--
+        Standaard element zonder addities
+        - div en figcap naast elkaar
+        - elk 50%
+        - geheel minimaal 100px hoog
+        - figcaption minimale padding
+        - in phone versie div boven, figcap onder
+    -->
+    <figure>
+        <div style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption>
+            Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+        </figcaption>
+    </figure>
+
+    <!--
+        Minimale hoogte
+        - h400: minimale hoogte van 400, moet kunnen voor 100,200,300,400,500;
+		- in phone versie moet hoogte op div worden gezet (50% van hoogte)
+    -->
+    <figure class="h400">
+        <div style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption>
+            Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+        </figcaption>
+    </figure>
+
+    <!--
+        Afwijkende breedte elementen
+        - w3, w9: 3/12 breedte, 9/12 breedte, moet kunnen voor 1 tot 12
+    -->
+    <figure>
+        <div class="w3" style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption class="w9">
+            Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+        </figcaption>
+    </figure>
+
+    <!--
+        Plaatje rechts ipv links
+        - rtl
+    -->
+    <figure class="rtl">
+        <div style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption>
+            Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+        </figcaption>
+    </figure>
+
+    <!--
+        Plaatje boven, content onder
+        - ttb (top to bottom)
+    -->
+    <figure class="ttb">
+        <div style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption>
+            Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+        </figcaption>
+    </figure>
+
+    <!--
+        Inhoud in figcaption staat onderin uitgelijnd
+        - ab (absolute bottom)
+    -->
+    <figure>
+        <div style="background-image: url(https://www.w3schools.com/html/pic_trulli.jpg);">
+
+        </div>
+        <figcaption class="ab">
+            <div>
+                Fig.1 - Trullai, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy. Fig.1 - Trulli, Puglia, Italy.
+            </div>
+        </figcaption>
+    </figure>
+
+</body>
+</html>

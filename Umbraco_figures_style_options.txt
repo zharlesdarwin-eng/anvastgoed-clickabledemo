@@ -1,0 +1,18 @@
+Richting: 
+- Naast, img links
+- Naast, img rechts (.rtl) 
+- Onder (.ttb)
+
+Hoogte:
+- 100,200,300,400,500 (.h100, h.500)
+
+BreedteL: w1,12
+BreedteR: w1,12
+
+Titel*: txt input
+Ondertitel*: txt input
+Plaatje*: img
+Tag: txt input
+Persoon: Keuzelijst persoon
+
+Figure extra css: .centeredtext

@@ -1,0 +1,32 @@
+http://webapplayers.com/inspinia_admin-v2.9.4/typography.html
+-> h1, h2, h3
+-> Paragraaph
+-> ul / ol
+
+http://webapplayers.com/inspinia_admin-v2.9.4/helper_classes.html
+-> color txt
+-> color bg
+-> image roundings
+-> paddings, margins
+-> font width
+-> borders
+
+http://webapplayers.com/inspinia_admin-v2.9.4/badges_labels.html
+-> badges
+
+http://webapplayers.com/inspinia_admin-v2.9.4/buttons.html
+-> basis knop
+-> 3 kleuren (colors)
+-> 3 maten (size)
+-> rounded
+-> btn met icon voor
+-> btn met icon na
+-> btn met alleen icon
+
+http://webapplayers.com/inspinia_admin-v2.9.4/table_basic.html
+-> basic
+-> striped
+-> hover
+
+http://webapplayers.com/inspinia_admin-v2.9.4/form_basic.html
+-> All form elements

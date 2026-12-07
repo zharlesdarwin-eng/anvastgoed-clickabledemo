@@ -1,0 +1,237 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <style>
+        *, ::after, ::before {
+            box-sizing: border-box;
+        }
+
+        html {
+            font-size: 62.5%;
+        }
+
+        body {
+            font-family: "open sans", "Helvetica Neue", Helvetica, Arial, sans-serif;
+            font-size: 1.4rem;
+            color: #676a6c;
+            overflow-x: hidden;
+            background-color: #f3f3f4;
+        }
+
+        h1, h2, h3 {
+            margin-top: 0rem;
+            margin-bottom: 0rem;
+            font-weight: 100;
+        }
+
+        p {
+            margin-top: 0;
+            margin-bottom: 1rem;
+        }
+
+        dl, ol, ul {
+            margin-top: 0;
+            margin-bottom: 2.5rem;
+        }
+
+        li dl, li ol, li ul {
+            margin-bottom: 0rem !important;
+        }
+
+        table {
+            width: 100%;
+            margin-bottom: 1rem;
+            color: #212529;
+            border-collapse: collapse;
+        }
+
+            table > caption + thead > tr:first-child > td,
+            table > caption + thead > tr:first-child > th,
+            table > colgroup + thead > tr:first-child > td,
+            table > colgroup + thead > tr:first-child > th,
+            table > thead:first-child > tr:first-child > td,
+            table > thead:first-child > tr:first-child > th {
+                border-top: 0;
+            }
+
+            table > thead > tr > th,
+            table > tbody > tr > th,
+            table > tfoot > tr > th,
+            table > thead > tr > td,
+            table > tbody > tr > td,
+            table > tfoot > tr > td {
+                border-top: 1px solid #e7eaec;
+                line-height: 1.42857;
+                padding: 8px;
+                vertical-align: top;
+            }
+
+            table > thead > tr > th {
+                border-bottom: 1px solid #DDDDDD;
+            }
+
+        th {
+            text-align: inherit;
+        }
+
+
+        .table-striped tbody tr:nth-of-type(odd) {
+            background-color: rgba(0,0,0,.05);
+        }
+
+        .table-hover tbody tr:hover {
+            background-color: rgba(0,0,0,.075);
+        }
+
+        .x2 {
+            font-size: 2rem;
+        }
+
+        .box {
+            margin-bottom: 2.5rem;
+            margin-top: 0;
+            padding: 0;
+        }
+
+            .box .title {
+                background-color: #ffffff;
+                border-color: #e7eaec;
+                border-style: solid solid none;
+                border-width: 1px;
+                padding: 1.5em 9em 0.8em 1.5em;
+                min-height: 4em;
+                -webkit-border-radius: 3px 3px 0 0;
+                -moz-border-radius: 3px 3px 0 0;
+                border-radius: 2px 2px 0 0;
+            }
+
+            .box .content {
+                background-color: #ffffff;
+                color: inherit;
+                padding: 1.5em 1.5em 1.5em 1.5em;
+                border-color: #e7eaec;
+                border-style: solid;
+                border-width: 1px;
+            }
+
+            .box .title h1, .box .title h2, .box .title h3 {
+                display: inline-block;
+                margin: 0 0 7px;
+                padding: 0;
+                text-overflow: ellipsis;
+            }
+    </style>
+</head>
+<body>
+    <h1>
+        Heading 1
+    </h1>
+    <h2>
+        Heading 2
+    </h2>
+    <h3>
+        Heading 3
+    </h3>
+
+    <h1>Heading 1</h1>
+    <p>
+        Lorem ipsum <strong>eget urna mollis</strong> ornare vel eu leo. <em>Cum sociisnatoque penatibus</em> et magnis dis parturient montes, <code>code</code> nascetur
+        ridiculus mus. Nullam id dolor id nibh ultricies vehicula ut id elit. Sed euismod aliquet sapien consequat tincidunt.
+    </p>
+
+    <p>
+        Vivamus sagittis lacus vel augue laoreet <abbr title="" data-original-title="Sample abbreviation">rutrum faucibus dolor auctor</abbr>. Duis mollis, est non commodo
+        luctus, nisi erat porttitor ligula, eget lacinia odio sem nec elit. Donec sed odio dui. Sed euismod aliquet sapien consequat tincidunt.
+    </p>
+
+    <p>
+        But I must explain to you how all this mistaken idea of denouncing pleasure and praising pain was born and I will give you a complete account of the system, and expound the actual.
+    </p>
+    <ul>
+        <li>But I must explain </li>
+        <li>To you how all this mistaken</li>
+        <li>Idea of denouncing pleasure </li>
+        <li>Great explorer of the truth</li>
+        <li>
+            To take a trivial example
+            <ul>
+                <li>Or one who avoids a pain</li>
+                <li>Indignation and dislike men</li>
+                <li>Nor again is there anyone </li>
+                <li>But who has any right</li>
+            </ul>
+        </li>
+        <li>That they cannot foresee</li>
+        <li>Who avoids a pain that produceg</li>
+        <li>Consequences that are extremely </li>
+    </ul>
+    <ol>
+        <li>But I must explain </li>
+        <li>To you how all this mistaken</li>
+        <li>Idea of denouncing pleasure </li>
+        <li>Great explorer of the truth</li>
+        <li>
+            To take a trivial example
+            <ul>
+                <li>Or one who avoids a pain</li>
+                <li>Indignation and dislike men</li>
+                <li>Nor again is there anyone </li>
+                <li>But who has any right</li>
+            </ul>
+        </li>
+        <li>That they cannot foresee</li>
+        <li>Who avoids a pain that produceg</li>
+        <li>Consequences that are extremely </li>
+    </ol>
+
+    <div class="box">
+        <div class="title">
+            <h3>Alerts Styles</h3>
+        </div>
+        <div class="content">
+            aa
+        </div>
+    </div>
+
+    <div class="box">
+        <div class="title">
+            <h3>Alerts Styles</h3>
+        </div>
+        <div class="content">
+
+            <table class="table-hover">
+                <thead>
+                    <tr>
+                        <th>#</th>
+                        <th>First Name</th>
+                        <th>Last Name</th>
+                        <th>Username</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1</td>
+                        <td>Mark</td>
+                        <td>Otto</td>
+                        <td>@mdo</td>
+                    </tr>
+                    <tr>
+                        <td>2</td>
+                        <td>Jacob</td>
+                        <td>Thornton</td>
+                        <td>@fat</td>
+                    </tr>
+                    <tr>
+                        <td>3</td>
+                        <td>Larry</td>
+                        <td>the Bird</td>
+                        <td>@twitter</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</body>
+</html>
